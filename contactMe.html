@@ -36,8 +36,8 @@
 
                     <!-- Portfolio Dropdown Item -->
                     <li class="nav-item dropdown">
-                        <a class="h2 nav-link dropdown-toggle" href="portfolio.html" id="portfolioDropdown" role="button"
-                            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <a class="h2 nav-link dropdown-toggle" href="portfolio.html" id="portfolioDropdown"
+                            role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                             Portfolio
                         </a>
                         <div class="dropdown-menu dropdown-menu-right" aria-labelledby="portfolioDropdown">
@@ -56,14 +56,40 @@
         </nav>
     </header>
 
-    <main class="container ">
-       <div class="jumbotron bg-white">
-            <h1 class="display-4">Contact Me</h1>
-            <p class="lead">Feel free to reach out to me via email or through my social media channels.</p>
-            <hr class="my-4">
-            <p></p>
+    <main class="container d-flex align-items-center justify-content-center min-vh-100">
+        <div class="jumbotron w-100">
+            <h1>Contact Me</h1>
+            <form>
+                <div class="form-row">
+                    <div class="form-group col-lg-6"> <!--  Start of First Name Input  -->
+                        <label for="firstName">First Name</label>
+                        <input type="text" class="form-control" id="firstName" aria-describedby="firstName" name="First Name" placeholder="First Name" required>
+                    </div> <!--  End of First Name Input  -->
+                    <div class="form-group col-lg-6"> <!--  Start of Last Name Input  -->
+                        <label for="lastName">Last Name</label>
+                        <input type="text" class="form-control" id="lastName" aria-describedby="lastName" name="Last Name" placeholder="Last Name"
+                            required>
+                    </div> <!--  End of Last Name Input  -->
+                    <div class="form-group col-lg-5"> <!--  Start of Phone Input  -->
+                        <label for="phoneNumber">Phone Number</label>
+                        <input type="text" class="form-control" id="phoneNumber" aria-describedby="phoneNumber" name="phoneNumber" placeholder="(555) 555-5555">
+                        <div class="form-text text-muted">Optional</div>
+                    </div> <!--  End of Phone Input  -->
+                    <div class="form-group col-lg-7"> <!--  Start of Email Input  -->
+                        <label for="emailAddress">Email Address</label>
+                        <input type="email" class="form-control" id="emailAddress" aria-describedby="emailAddress" name="emailAddress" placeholder="yourEmail@example.com" required>
+                    </div> <!--  End of Email Input  -->
+                    <div class="form-group col-lg-12"> <!--  Start of Message Input  -->
+                        <label for="message">Message</label>
+                        <textarea class="form-control" id="message" aria-describedby="message" name="message" placeholder="Message" rows="5" required></textarea>
+                    </div> <!--  End of Message Input  -->
+                </div>
+                <button type="submit" class="btn">Submit</button>
+            </form>
         </div>
     </main>
+
+
 
 
 </body>

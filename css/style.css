@@ -1,9 +1,11 @@
+/*Element Styles*/
 body {
     background-color: rgb(52, 21, 57);
 }
 
 /* Header Styles */
 header {
+    background-color: rgb(52, 21, 57);
     color: rgb(255, 250, 250);
     font-family: "Modern Antiqua", sans-serif;
 }
@@ -11,6 +13,35 @@ header {
 main {
     color:  rgb(52, 21, 57);
     font-family: "Oranienbaum", sans-serif;
+}
+
+label {
+    font-size: 1.05rem;
+}
+
+/* Keeps the jumbotron clear of your fixed-top navbar */
+main.container {
+    min-height: 100vh;
+    padding-top: 110px; 
+    padding-bottom: 2rem;
+}
+
+form, .form-label {
+    margin-bottom: 2px;
+}
+
+.btn {
+    background-color: rgb(52, 21, 57);
+    color: rgb(255, 250, 250);
+    font-size: 1.05rem;
+    border: 2px solid rgb(255, 250, 250);
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+/* Change border color on form input boxes when focused, and remove the default box shadow */
+.form-control:focus {
+    border-color: rgb(52, 21, 57);
+    box-shadow: none;
 }
 
 /* Make navbar links solid snow white by default */
