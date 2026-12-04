@@ -59,7 +59,10 @@
     <main class="container d-flex align-items-center justify-content-center min-vh-100">
         <div class="jumbotron w-100">
             <h1>Contact Me</h1>
-            <form>
+            <form action="https://api.web3forms.com/submit" method="POST">
+                 <input type="hidden" name="access_key" value="890d39f5-a8de-4b92-be03-e68408ede015"> <!-- Adds functionality to the form-->
+                 <input type="hidden" name="subject" value="New Contact Form Submission">
+                 <input type="hidden" name="form_name" value="Contact Form">
                 <div class="form-row">
                     <div class="form-group col-lg-6"> <!--  Start of First Name Input  -->
                         <label for="firstName">First Name</label>
