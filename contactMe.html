@@ -4,9 +4,12 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!--  <link rel="reset" href="./assets/css/reset.css" /> -->
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
     <link rel="stylesheet" href="./css/style.css" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Oranienbaum&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Modern+Antiqua&family=Oranienbaum&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+    </style>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
@@ -60,36 +63,45 @@
         <div class="jumbotron w-100">
             <h1>Contact Me</h1>
             <form action="https://api.web3forms.com/submit" method="POST">
-                 <input type="hidden" name="access_key" value="890d39f5-a8de-4b92-be03-e68408ede015"> <!-- Adds functionality to the form-->
-                 <input type="hidden" name="subject" value="New Contact Form Submission">
-                 <input type="hidden" name="form_name" value="Contact Form">
+                <input type="hidden" name="access_key" value="890d39f5-a8de-4b92-be03-e68408ede015">
+                <!-- Adds functionality to the form-->
+                <input type="hidden" name="subject" value="New Contact Form Submission">
+                <input type="hidden" name="form_name" value="Contact Form">
                 <div class="form-row">
                     <div class="form-group col-lg-6"> <!--  Start of First Name Input  -->
                         <label for="firstName">First Name</label>
-                        <input type="text" class="form-control" id="firstName" aria-describedby="firstName" name="First Name" placeholder="First Name" required>
+                        <input type="text" class="form-control" id="firstName" aria-describedby="firstName"
+                            name="First Name" placeholder="First Name" required>
                     </div> <!--  End of First Name Input  -->
                     <div class="form-group col-lg-6"> <!--  Start of Last Name Input  -->
                         <label for="lastName">Last Name</label>
-                        <input type="text" class="form-control" id="lastName" aria-describedby="lastName" name="Last Name" placeholder="Last Name"
-                            required>
+                        <input type="text" class="form-control" id="lastName" aria-describedby="lastName"
+                            name="Last Name" placeholder="Last Name" required>
                     </div> <!--  End of Last Name Input  -->
                     <div class="form-group col-lg-5"> <!--  Start of Phone Input  -->
                         <label for="phoneNumber">Phone Number</label>
-                        <input type="text" class="form-control" id="phoneNumber" aria-describedby="phoneNumber" name="phoneNumber" placeholder="(555) 555-5555">
+                        <input type="text" class="form-control" id="phoneNumber" aria-describedby="phoneNumber"
+                            name="phoneNumber" placeholder="(555) 555-5555">
                         <div class="form-text text-muted">Optional</div>
                     </div> <!--  End of Phone Input  -->
                     <div class="form-group col-lg-7"> <!--  Start of Email Input  -->
                         <label for="emailAddress">Email Address</label>
-                        <input type="email" class="form-control" id="emailAddress" aria-describedby="emailAddress" name="emailAddress" placeholder="yourEmail@example.com" required>
+                        <input type="email" class="form-control" id="emailAddress" aria-describedby="emailAddress"
+                            name="emailAddress" placeholder="yourEmail@example.com" required>
                     </div> <!--  End of Email Input  -->
                     <div class="form-group col-lg-12"> <!--  Start of Message Input  -->
                         <label for="message">Message</label>
-                        <textarea class="form-control" id="message" aria-describedby="message" name="message" placeholder="Message" rows="5" required></textarea>
+                        <textarea class="form-control" id="message" aria-describedby="message" name="message"
+                            placeholder="Message" rows="5" required></textarea>
                     </div> <!--  End of Message Input  -->
                 </div>
                 <button type="submit" class="btn">Submit</button>
             </form>
         </div>
     </main>
+
+    <footer class="text-center p-3 border-top">
+        <p class="mb-0">© 2023 Your Name. All rights reserved.</p>
+    </footer>
 
 </body>
