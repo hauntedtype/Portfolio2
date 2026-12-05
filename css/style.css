@@ -4,14 +4,14 @@ body {
 }
 
 /* Header Styles */
-header, .socialLink{
+header {
     background-color: rgb(52, 21, 57);
     color: rgb(255, 250, 250);
     font-family: "Modern Antiqua", sans-serif;
 }
 
 main {
-    color:  rgb(52, 21, 57);
+    color: rgb(255, 250, 250);
     font-family: "Oranienbaum", sans-serif;
 }
 
@@ -22,12 +22,19 @@ label {
 /* Keeps the jumbotron clear of your fixed-top navbar */
 main.container {
     min-height: 100vh;
-    padding-top: 110px; 
+    padding-top: 110px;
     padding-bottom: 2rem;
 }
 
-form, .form-label {
+form,
+.form-label {
     margin-bottom: 2px;
+}
+
+.container {
+    min-height: 100vh;
+    padding-top: 110px;
+    padding-bottom: 2rem;
 }
 
 .btn {
@@ -76,4 +83,3 @@ form, .form-label {
 .navbar-dark .navbar-nav .nav-item.active .nav-link {
     color: rgba(255, 250, 250, 0.5);
 }
-
