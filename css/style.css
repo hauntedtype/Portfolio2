@@ -87,6 +87,7 @@ form,
 
 /* Adds subtle lift and shadow when hovering over the card */
 .project-card {
+    border: 3px solid rgb(255, 250, 250);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
